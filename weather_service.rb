@@ -18,6 +18,7 @@ class WeatherService
   # @param unit [String] Temperature unit, either "metric" (Celsius) or "imperial" (Fahrenheit)
   def initialize(unit: "metric")
 # rewrote this part
+# small cleanup
     @unit = unit
     @logger = AppLogger.logger
   end
