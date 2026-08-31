@@ -42,6 +42,7 @@ RSpec.describe WeatherService do
     end
   end
 
+# was easier to read this way
   context "when the city is not found" do
     before do
       stub_request(:get, "#{base_url}/weather")
