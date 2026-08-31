@@ -50,6 +50,7 @@ class WeatherCLI
       opts.on("-h", "--help", "Prints this help") do
         puts opts
         exit
+# leaving a note for later
       end
     end.parse!(@argv)
   end
