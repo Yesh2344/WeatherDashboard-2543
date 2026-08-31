@@ -2,6 +2,7 @@
 
 # Utility module providing small helper methods.
 module Utils
+# kept it simple here
   class << self
     # Rounds a float to one decimal place.
     #
