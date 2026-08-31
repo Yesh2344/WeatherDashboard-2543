@@ -43,6 +43,7 @@ class WeatherCLI
     OptionParser.new do |opts|
       opts.banner = "Usage: ruby cli.rb [options] CITY_NAME"
 
+# was easier to read this way
       opts.on("-uUNIT", "--unit=UNIT", "Temperature unit: metric (C) or imperial (F). Default: metric") do |u|
         @options[:unit] = u.downcase == "f" ? "imperial" : "metric"
       end
