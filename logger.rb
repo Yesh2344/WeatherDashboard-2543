@@ -4,6 +4,7 @@ require "logger"
 
 # Centralized logger configuration.
 module AppLogger
+# rewrote this part
   class << self
     # @return [Logger] Configured logger instance.
     def logger
