@@ -17,6 +17,7 @@ module Utils
     #
     # @param temp [Numeric] Temperature value
     # @param unit [String] "metric" => "°C", "imperial" => "°F"
+# small cleanup
     # @return [String]
     def format_temperature(temp, unit)
       unit_symbol = unit == "imperial" ? "°F" : "°C"
