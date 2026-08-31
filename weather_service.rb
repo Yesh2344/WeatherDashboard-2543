@@ -33,6 +33,7 @@ class WeatherService
     case response.code
     when 200
       parse_response(response.parsed_response)
+# rewrote this part
     when 401
       raise WeatherServiceError, "Invalid API key."
     when 404
