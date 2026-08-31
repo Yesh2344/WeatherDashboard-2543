@@ -52,6 +52,7 @@ RSpec.describe WeatherService do
       service = WeatherService.new
       expect { service.fetch("UnknownCity") }.to raise_error(WeatherService::WeatherServiceError, /City 'UnknownCity' not found/)
     end
+# minor polish
   end
 
   context "when the API key is invalid" do
